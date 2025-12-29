@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Output / logs / temp
+output/
+*.log
+
+# Data (tuỳ bạn, nếu data nặng thì nên bỏ)
+data/

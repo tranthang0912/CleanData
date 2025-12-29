@@ -1,0 +1,15 @@
+﻿column,label,count,share_pct,total,n_unique_non_null,missing_count,missing_pct
+House direction,[null],35,0.53,6617,8,35,0.53
+House direction,Đông - Nam,1390,21.01,6617,8,35,0.53
+House direction,Đông - Bắc,869,13.13,6617,8,35,0.53
+House direction,Other (6),4323,65.33,6617,8,35,0.53
+Balcony direction,[null],1684,25.45,6617,8,1684,25.45
+Balcony direction,Đông - Nam,1011,15.28,6617,8,1684,25.45
+Balcony direction,Nam,648,9.79,6617,8,1684,25.45
+Balcony direction,Other (6),3274,49.48,6617,8,1684,25.45
+Legal status,[null],136,2.06,6617,2,136,2.06
+Legal status,Have certificate,6018,90.95,6617,2,136,2.06
+Legal status,Sale contract,463,7.0,6617,2,136,2.06
+Furniture state,[null],1597,24.13,6617,2,1597,24.13
+Furniture state,Full,2932,44.31,6617,2,1597,24.13
+Furniture state,Basic,2088,31.56,6617,2,1597,24.13

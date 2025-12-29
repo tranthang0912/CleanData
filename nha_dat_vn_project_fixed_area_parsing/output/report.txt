@@ -1,0 +1,40 @@
+=== BAO CAO XU LY DU LIEU NHA DAT ===
+Thoi gian: 2025-12-29 06:29:47
+Input: data\vietnam_housing_dataset.csv
+Output: output
+
+=== THONG KE LAM SACH ===
+so_dong_truoc: 30230
+loai_trung_lap: 0
+loai_thieu_area_hoac_price: 0
+loai_area_price_khong_hop_le: 0
+loai_area_ngoai_nguong_hop_ly: 2
+loai_theo_quy_tac_unknown: 23611
+so_dong_sau: 6617
+
+=== FILE XUAT RA ===
+output\cleaned.csv
+output\summary.xlsx
+output\profile_dinh_tinh.xlsx
+output\profile_dinh_tinh_long.csv
+
+=== BIEU DO (PNG) ===
+output\plots\price_hist_kde.png
+output\plots\scatter_area_vs_price.png
+output\plots\scatter_frontage_vs_price.png
+output\plots\scatter_access_road_vs_price.png
+output\plots\scatter_floors_vs_price.png
+output\plots\scatter_bedrooms_vs_price.png
+output\plots\scatter_bathrooms_vs_price.png
+output\plots\correlation_heatmap_full.png
+output\plots\pie_legal_status.png
+output\plots\pie_furniture_state.png
+output\plots\box_price_by_province_top15.png
+output\plots\per_column\dist_area.png
+output\plots\per_column\dist_frontage.png
+output\plots\per_column\dist_access_road.png
+output\plots\per_column\dist_floors.png
+output\plots\per_column\dist_bedrooms.png
+output\plots\per_column\dist_bathrooms.png
+output\plots\per_column\dist_price.png
+output\plots\per_column\dist_price_per_m2.png

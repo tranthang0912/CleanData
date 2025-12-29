@@ -1,0 +1,20 @@
+{
+  "run_time": "2025-12-28T19:20:06",
+  "input": "data\\vietnam_housing_dataset.csv",
+  "rows_before": 30230,
+  "rows_after": 6617,
+  "params": {
+    "sep": ",",
+    "tao_bieu_do": true,
+    "top_k_dinh_tinh": 2,
+    "min_share_pct_dinh_tinh": null
+  },
+  "outputs": {
+    "cleaned": "cleaned.csv",
+    "summary": "summary.xlsx",
+    "profile_excel": "profile_dinh_tinh.xlsx",
+    "profile_csv": "profile_dinh_tinh_long.csv",
+    "report": "report.txt",
+    "plots_count": 18
+  }
+}
